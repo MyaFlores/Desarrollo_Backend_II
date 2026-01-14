@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de tareas</title>
+</head>
+<body>
+
+    <h1>Mis tareas</h1>
+
+    <!-- FORMULARIO PARA AGREGAR TAREA -->
+    <form method="post">
+        {% csrf_token %}
+        <input 
+            type="text" 
+            name="titulo" 
+            placeholder="Escribe una nueva tarea"
+            required
+        >
+        <button type="submit">Agregar</button>
+    </form>
+
+    <hr>
+
+    {% if tareas %}
+        <ul>
+            {% for tarea in tareas %}
+                <li>
+                    {{ tarea.titulo }}
+                    {% if tarea.completada %}
+                        ✅
+                    {% else %}
+                        ❌
+                    {% endif %}
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No hay tareas registradas.</p>
+    {% endif %}
+
+</body>
+</html>
