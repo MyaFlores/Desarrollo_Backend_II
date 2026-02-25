@@ -1,0 +1,17 @@
+# Entorno virtual
+venv/
+.env
+
+# Archivos Python
+__pycache__/
+*.pyc
+
+# Base de datos
+db.sqlite3
+
+# Archivos Django
+*.log
+staticfiles/
+
+# Sistema
+.DS_Store
