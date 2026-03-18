@@ -1,0 +1,478 @@
+/* ===== RESET Y ESTILOS BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9edf5 100%);
+    min-height: 100vh;
+    padding: 30px 0;
+    color: #2c3e50;
+}
+
+/* ===== TIPOGRAFÍA ===== */
+h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #0a2472;
+    letter-spacing: -0.5px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+h1 i {
+    color: #1e3c72;
+    margin-right: 10px;
+}
+
+h5 {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 40, 100, 0.08);
+    background: #ffffff;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 18px 20px;
+    border-bottom: none;
+}
+
+.card-header.bg-primary {
+    background: linear-gradient(135deg, #1e3c72 0%, #0a2472 100%) !important;
+}
+
+.card-header.bg-info {
+    background: linear-gradient(135deg, #2c7be0 0%, #1a56b0 100%) !important;
+}
+
+.card-header.bg-dark {
+    background: linear-gradient(135deg, #1a2639 0%, #0d1b2a 100%) !important;
+}
+
+.card-header h5 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.card-header h5 i {
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* ===== FORMULARIOS ===== */
+.form-label {
+    font-weight: 500;
+    color: #1e3c72;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-control {
+    border: 2px solid #e0e7f0;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 0.95rem;
+    color: #2c3e50;
+    background-color: #f8fafd;
+}
+
+.form-control:focus {
+    border-color: #1e3c72;
+    box-shadow: 0 0 0 3px rgba(30, 60, 114, 0.1);
+    outline: none;
+    background-color: #ffffff;
+}
+
+.form-control[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.form-control[type="number"]::-webkit-inner-spin-button,
+.form-control[type="number"]::-webkit-outer-spin-button {
+    opacity: 0.5;
+    height: 20px;
+}
+
+select.form-control {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231e3c72' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 16px;
+    padding-right: 45px;
+}
+
+/* ===== BOTONES ===== */
+.btn {
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #27ae60 0%, #219a52 100%);
+    color: white;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #219a52 0%, #1e8449 100%);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #1e3c72 0%, #0a2472 100%);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #163258 0%, #081d5a 100%);
+}
+
+.btn-outline-secondary {
+    background: white;
+    border: 2px solid #1e3c72;
+    color: #1e3c72;
+}
+
+.btn-outline-secondary:hover {
+    background: #1e3c72;
+    color: white;
+    border-color: #1e3c72;
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(135deg, #475569 0%, #334155 100%);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    color: white;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #c82333 0%, #b11f2d 100%);
+}
+
+.btn-group {
+    gap: 5px;
+}
+
+.btn-group .btn {
+    border-radius: 8px !important;
+    flex: 1;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+/* ===== TABLAS ===== */
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    margin: 0;
+}
+
+.table thead th {
+    background: linear-gradient(135deg, #1e3c72 0%, #0a2472 100%);
+    color: white;
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 15px 12px;
+    border: none;
+}
+
+.table thead th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.table thead th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.table tbody tr {
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 40, 100, 0.05);
+}
+
+.table tbody td {
+    padding: 15px 12px;
+    vertical-align: middle;
+    border: none;
+    color: #2c3e50;
+    font-size: 0.95rem;
+}
+
+.table tbody td:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.table tbody td:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+/* Badges en la tabla */
+.badge.bg-info {
+    background: linear-gradient(135deg, #e8f0fe 0%, #d1e0fc 100%) !important;
+    color: #1e3c72;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+/* ID del empleado */
+.text-muted small {
+    color: #64748b;
+    font-family: monospace;
+    font-size: 0.85rem;
+}
+
+/* ===== BADGES Y CONTADORES ===== */
+.badge.bg-light {
+    background: #6a8fd4 !important;
+    color: white;
+    font-size: 0.9rem;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+/* ===== ALERTAS Y MENSAJES ===== */
+.alert {
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.alert-info {
+    background: linear-gradient(135deg, #e8f0fe 0%, #d1e0fc 100%);
+    color: #1e3c72;
+    border-left: 4px solid #1e3c72;
+}
+
+.alert-success {
+    background: linear-gradient(135deg, #e1f7e8 0%, #c8efd4 100%);
+    color: #1e8449;
+    border-left: 4px solid #27ae60;
+}
+
+.alert-warning {
+    background: linear-gradient(135deg, #fff4e5 0%, #ffe9cc 100%);
+    color: #b45b0b;
+    border-left: 4px solid #f39c12;
+}
+
+.alert-danger {
+    background: linear-gradient(135deg, #fdeaea 0%, #fbd5d5 100%);
+    color: #b11f2d;
+    border-left: 4px solid #dc3545;
+}
+
+/* ===== MENSAJE SIN EMPLEADOS ===== */
+#sinEmpleados {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 50px 20px !important;
+}
+
+#sinEmpleados i {
+    color: #a0b8d4 !important;
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+#sinEmpleados p {
+    color: #64748b;
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .container {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px 0;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .card-header {
+        padding: 15px;
+    }
+    
+    .card-body {
+        padding: 20px;
+    }
+    
+    .btn-group {
+        flex-direction: column;
+    }
+    
+    .btn-group .btn {
+        width: 100%;
+        margin: 2px 0;
+    }
+    
+    .table thead {
+        display: none;
+    }
+    
+    .table tbody tr {
+        display: block;
+        margin-bottom: 15px;
+        border-radius: 10px;
+    }
+    
+    .table tbody td {
+        display: block;
+        text-align: right;
+        padding: 12px 15px;
+        position: relative;
+        border-bottom: 1px solid #eef2f6;
+    }
+    
+    .table tbody td:before {
+        content: attr(data-label);
+        float: left;
+        font-weight: 600;
+        color: #1e3c72;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+    }
+    
+    .table tbody td:last-child {
+        border-bottom: none;
+    }
+    
+    .table tbody td:first-child {
+        border-radius: 10px 10px 0 0;
+    }
+    
+    .table tbody td:last-child {
+        border-radius: 0 0 10px 10px;
+    }
+    
+    #sinEmpleados {
+        padding: 30px 15px !important;
+    }
+    
+    #sinEmpleados i {
+        font-size: 3rem;
+    }
+    
+    #sinEmpleados p {
+        font-size: 1rem;
+    }
+}
+
+/* ===== UTILIDADES ===== */
+.shadow {
+    box-shadow: 0 4px 12px rgba(0, 30, 80, 0.05) !important;
+}
+
+.shadow-sm {
+    box-shadow: 0 2px 8px rgba(0, 30, 80, 0.03) !important;
+}
+
+.shadow-lg {
+    box-shadow: 0 8px 24px rgba(0, 30, 80, 0.08) !important;
+}
+
+/* Estilo para el fondo del contenedor principal */
+.container {
+    max-width: 1400px;
+}
+
+/* Estilo para los espacios */
+.mt-4 {
+    margin-top: 2rem;
+}
+
+.mb-4 {
+    margin-bottom: 2rem;
+}
+
+.mb-3 {
+    margin-bottom: 1.5rem;
+}
+
+.py-4 {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* ===== SCROLLBAR PERSONALIZADO ===== */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #1e3c72 0%, #0a2472 100%);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #163258 0%, #081d5a 100%);
+}
+
+/* ===== FOOTER (OPCIONAL) ===== */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px 0;
+    color: #64748b;
+    font-size: 0.9rem;
+    border-top: 1px solid #e0e7f0;
+}
+
+footer i {
+    color: #1e3c72;
+}
